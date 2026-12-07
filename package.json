@@ -1,0 +1,37 @@
+{
+  "name": "test-git",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sheyla23/test-git.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sheyla23/test-git/issues"
+  },
+  "homepage": "https://github.com/Sheyla23/test-git#readme",
+  "dependencies": {
+    "axios": "0.21.0",
+    "chalk": "2.4.2",
+    "express": "4.16.0",
+    "jsonwebtoken": "8.5.1",
+    "lodash": "4.17.11",
+    "minimist": "1.2.0",
+    "moment": "2.19.0",
+    "node-fetch": "2.6.0",
+    "request": "2.88.0",
+    "uuid": "3.4.0"
+  },
+  "devDependencies": {
+    "eslint": "6.8.0",
+    "mocha": "6.2.0"
+  }
+}
